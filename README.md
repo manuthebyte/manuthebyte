@@ -2,12 +2,12 @@
 ![](https://komarev.com/ghpvc/?username=manuthebyte)
 
 ### 👋 About Me  
-- 🎂 20 years old  
+- 🎂 22 years old  
 - 🇦🇹 Vienna, Austria  
 - 💻 Passionate software developer & founder of **[Pear Studios 🍐](https://pear.at)**  
 
 I love crafting sleek, efficient, and scalable software – from Flutter apps to full-stack web systems.  
-At **Pear Studios**, I help startups and companies bring their ideas to life with beautiful code and clean design.  
+At **Pear Studios**, I help startups and companies get a Website, starting at 79 € per month. This includes all the things like Hosting, Domain and SSL.
 
 ---
 
@@ -19,11 +19,11 @@ At **Pear Studios**, I help startups and companies bring their ideas to life wit
 ---
 
 ### 🚀 Pear Studios
-> **Pear Studios e.U.** is a Vienna-based software agency focused on app, web, and custom software development.  
-> 💡 We turn ideas into reliable, production-ready digital products — modern, fast, and beautifully designed.  
+> **Pear Studios e.U.** is my Vienna-based web-development company.
+> 💡 At Pear, I design websites for my customers, and keep the site up-to-date longterm.
 > 📅 Book a free consultation → [pear.at](https://pear.at)
 
-*(If you like my projects here, imagine what we can build for you.)* 😄  
+*(If you like my projects here, imagine what I can build for you.)* 😄  
 
 ---
 
